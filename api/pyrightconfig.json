@@ -8,7 +8,6 @@
     "extensions",
     "libs",
     "controllers/console/datasets",
-    "core/ops",
     "core/tools",
     "core/model_runtime",
     "core/workflow/nodes",
